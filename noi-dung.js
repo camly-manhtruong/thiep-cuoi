@@ -27,7 +27,7 @@ window.THIEP = {
 
   // Ngày giờ chính: dùng cho phong bì, tờ lịch và đồng hồ đếm ngược.
   // Viết theo mẫu NĂM-THÁNG-NGÀY T GIỜ:PHÚT. Thứ trong tuần tự tính.
-  ngayCuoi: "2027-01-08T11:00",
+  ngayCuoi: "2027-01-08T17:00",
 
   cauTrich: "Gặp được nhau là duyên,\nở lại bên nhau là một đời.",
   loiMoi: "Trân trọng kính mời quý khách\ntới dự lễ cưới của hai con chúng tôi",
@@ -35,17 +35,17 @@ window.THIEP = {
   // Thêm hoặc bớt sự kiện bằng cách chép / xoá cả khối { ... },
   suKien: [
     {
-      ten: "Lễ Vu Quy",
-      luc: "2027-01-08",             // chưa có giờ; có rồi thì viết "2027-01-08T09:00"
+      ten: "Tiệc Cưới",
+      luc: "2027-01-08T17:00",
       amLich: "Ngày 1 tháng 12 năm Bính Ngọ",
       noi: "Tư gia nhà gái",
       diaChi: "Cụm 8, xã Liên Minh, Hà Nội",
       banDo: "",   // dán link chia sẻ Google Maps; để trống thì ẩn nút "Xem bản đồ"
     },
     {
-      ten: "Tiệc Cưới",
-      luc: "2027-01-08",             // chưa có giờ; có rồi thì viết "2027-01-08T11:00"
-      amLich: "Ngày 1 tháng 12 năm Bính Ngọ",
+      ten: "Lễ Đón Dâu",
+      luc: "2027-01-09T13:00",
+      amLich: "Ngày 2 tháng 12 năm Bính Ngọ",
       noi: "Tư gia nhà gái",
       diaChi: "Cụm 8, xã Liên Minh, Hà Nội",
       banDo: "",
