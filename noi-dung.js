@@ -43,7 +43,7 @@ window.THIEP = {
       banDo: "",   // dán link chia sẻ Google Maps; để trống thì ẩn nút "Xem bản đồ"
     },
     {
-      ten: "Lễ Đón Dâu",
+      ten: "Lễ Đưa Dâu",
       luc: "2027-01-09T13:00",
       amLich: "Ngày 2 tháng 12 năm Bính Ngọ",
       noi: "Tư gia nhà gái",
