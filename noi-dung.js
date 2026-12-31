@@ -66,7 +66,7 @@ window.THIEP = {
   ],
 
   // Nhạc nền: chép file mp3 vào thư mục thiệp rồi ghi tên, ví dụ "nhac.mp3". Để trống = không có nhạc.
-  nhac: "",
+  nhac: "nhac.mp3",
 
   // Mừng cưới: để danh sách rỗng [] nếu không muốn có mục này.
   // qr là ảnh mã QR lưu từ app ngân hàng; để "" nếu chỉ ghi số tài khoản.

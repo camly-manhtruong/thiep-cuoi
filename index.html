@@ -297,7 +297,7 @@ const doKhung=new ResizeObserver(()=>{const w=khungDiv.clientWidth,h=khungDiv.cl
 
 /* ---------- Mở thiệp & nhạc ---------- */
 const nutNhac=$('#nhac'); let loa;
-if(T.nhac){loa=new Audio(T.nhac);loa.loop=true;loa.preload='none';
+if(T.nhac){loa=new Audio(T.nhac);loa.loop=true;loa.preload='none';loa.volume=.6;
   const ve=()=>nutNhac.classList.toggle('tat',loa.paused);loa.onplay=loa.onpause=ve;ve();
   loa.onerror=()=>nutNhac.hidden=true;nutNhac.onclick=()=>loa.paused?loa.play().catch(()=>{}):loa.pause()}
 scrollTo(0,0);history.scrollRestoration='manual';document.body.classList.add('khoa');
