@@ -38,7 +38,7 @@ window.THIEP = {
       ten: "Tiệc Cưới",
       luc: "2027-01-08T17:00",
       amLich: "Ngày 1 tháng 12 năm Bính Ngọ",
-      noi: "Tư gia nhà gái",
+      noi: "Nhà gái",
       diaChi: "Cụm 8, xã Liên Minh, Hà Nội",
       banDo: "",   // dán link chia sẻ Google Maps; để trống thì ẩn nút "Xem bản đồ"
     },
@@ -46,7 +46,7 @@ window.THIEP = {
       ten: "Lễ Đưa Dâu",
       luc: "2027-01-09T13:00",
       amLich: "Ngày 2 tháng 12 năm Bính Ngọ",
-      noi: "Tư gia nhà gái",
+      noi: "Nhà gái",
       diaChi: "Cụm 8, xã Liên Minh, Hà Nội",
       banDo: "",
     },
